@@ -335,10 +335,10 @@ This project showcases:
 
 ## 📞 Contact & Portfolio
 
-**Your Name**  
-Email: your.email@example.com  
-LinkedIn: linkedin.com/in/yourprofile  
-GitHub: github.com/yourusername  
+**Nathan St. Pierre, PhD**  
+Email: nathan.stpierre@gmail.com
+LinkedIn: linkedin.com/in/doctorn8  
+GitHub: github.com/doctorn8  
 
 ## 📄 License
 
@@ -346,4 +346,4 @@ This project is for portfolio demonstration purposes.
 
 ---
 
-**Built for L3Harris Technologies and similar defense/aerospace data engineering roles.**
+**Built for defense/aerospace data engineering roles.**
